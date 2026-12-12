@@ -1,0 +1,25 @@
+jugador_id,nombre,club,posicion,precio,puntos_totales,activo,goles,asistencias,atajadas
+J01,Thibaut Courtois,Real Madrid,POR,9.0,28,True,0,0,19.0
+J02,Alisson Becker,Liverpool,POR,8.5,26,True,0,0,17.0
+J03,Jan Oblak,Atletico Madrid,POR,8.0,24,True,0,0,16.0
+J04,Luis Malagon,Club America,POR,6.5,21,True,0,0,15.0
+J05,Virgil van Dijk,Liverpool,DEF,9.5,32,True,2,1,
+J06,William Saliba,Arsenal,DEF,9.0,30,True,1,1,
+J07,Achraf Hakimi,PSG,DEF,9.0,34,True,2,3,
+J08,Antonio Rudiger,Real Madrid,DEF,8.5,27,True,1,0,
+J09,Alejandro Grimaldo,Bayer Leverkusen,DEF,8.5,33,True,2,4,
+J10,Johan Vasquez,Genoa,DEF,6.5,20,True,0,1,
+J11,Dani Carvajal,Real Madrid,DEF,8.0,12,False,0,1,
+J12,Jude Bellingham,Real Madrid,MED,12.5,44,True,4,3,
+J13,Kevin De Bruyne,Manchester City,MED,11.5,40,True,2,6,
+J14,Cole Palmer,Chelsea,MED,11.0,46,True,5,3,
+J15,Florian Wirtz,Bayer Leverkusen,MED,11.0,41,True,3,4,
+J16,Pedri Gonzalez,FC Barcelona,MED,10.0,35,True,2,4,
+J17,Edson Alvarez,West Ham,MED,7.5,23,True,1,1,
+J18,Erling Haaland,Manchester City,DEL,14.0,52,True,7,1,
+J19,Kylian Mbappe,Real Madrid,DEL,14.0,49,True,6,2,
+J20,Vinicius Junior,Real Madrid,DEL,13.5,47,True,5,4,
+J21,Mohamed Salah,Liverpool,DEL,13.0,50,True,6,4,
+J22,Lamine Yamal,FC Barcelona,DEL,12.0,43,True,4,5,
+J23,Santiago Gimenez,AC Milan,DEL,9.5,36,True,4,2,
+J24,Harry Kane,Bayern Munich,DEL,13.5,48,True,6,3,
